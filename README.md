@@ -39,8 +39,6 @@ The goal of this project is to develop hands-on experience with cloud infrastruc
 
 - Live Aircraft Tracking Dashboard
 - Automated Telemetry Alerts
-- Multi-Station Data Collection
-- Satellite Telemetry Reception
 - Automated Infrastructure Deployment (CI/CD)
 - Data Visualization
 - Cloud Resource Redundancy
